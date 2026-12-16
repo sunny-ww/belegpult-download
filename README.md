@@ -13,7 +13,7 @@ erzeugen und der Steuerberatung die Unterlagen für das Jahr übergeben – ohne
 | **Daten** | Liegen lokal auf deinem Mac (Ordner wählbar, z. B. in einer Nextcloud). Kein Konto, keine Cloud, keine KI-Dienste |
 | **Installation** | `Belegpult.dmg` laden, öffnen, App nach *Programme* ziehen |
 | **Sicherheit** | Signiert und von Apple notarisiert. Updates sind zusätzlich mit dem Schlüssel des Herausgebers unterschrieben |
-| **Updates** | Einmal täglich beim Start (abschaltbar), Installation auf Knopfdruck, kein Konto nötig |
+| **Updates** | Suche höchstens einmal täglich beim Start (abschaltbar), Installation auf Knopfdruck, kein Konto nötig |
 | **Sprache** | Deutsch |
 
 ## Was Belegpult kann
@@ -61,6 +61,13 @@ erzeugen und der Steuerberatung die Unterlagen für das Jahr übergeben – ohne
 - Nicht abgebildet: nicht steuerbare sonstige Leistungen an Drittländer, Differenzbesteuerung (§ 25a), Durchschnittssätze (§ 24)
 - Die Wahl des richtigen Steuerfalls bleibt eine steuerliche Entscheidung
 - Intel-Macs, iPhone, iPad und Windows werden nicht unterstützt
+
+## Update-Suche und Verbindung zu GitHub
+
+Belegpult fragt beim Start bei GitHub nach neuen Versionen (voreingestellt, höchstens einmal täglich). Dabei erhält
+GitHub Verbindungsdaten wie deine IP-Adresse; Belegdaten werden nicht mitgesendet. Die automatische Suche lässt sich
+unter *Einstellungen → Allgemein → Updates* abschalten, die Suche von Hand bleibt möglich. Die Suche lädt kein
+Programmpaket herunter; Download und Installation startest du selbst.
 
 ## Installieren und aktualisieren
 
