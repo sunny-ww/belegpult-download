@@ -56,5 +56,6 @@ Die Wahl des richtigen Steuerfalls bleibt eine steuerliche Entscheidung.
 
 - Bei gemeinsamem Datenordner immer nur an einem Rechner zur Zeit arbeiten.
 - Belegpult ist keine Buchhaltung und nicht GoBD-zertifiziert. Abläufe und Aufbewahrung bitte mit der Steuerberatung klären.
+- Für die Unterlagen gibt es eine [Vorlage zur Verfahrensdokumentation](Verfahrensdokumentation.md) zum Ausfüllen.
 
 Hier liegen nur die fertigen Programme, kein Quellcode. Die Screenshots zeigen Beispieldaten.
