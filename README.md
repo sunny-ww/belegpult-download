@@ -1,6 +1,6 @@
 # Belegpult
 
-Ein einfaches Rechnungsprogramm für den Mac: Rechnungen und Angebote schreiben, Zahlungen verfolgen, E-Rechnungen
+Ein einfaches Rechnungsprogramm für Mac und Windows: Rechnungen und Angebote schreiben, Zahlungen verfolgen, E-Rechnungen
 erzeugen und der Steuerberatung die Unterlagen für das Jahr übergeben – ohne Abo, ohne Cloud, ohne Schnickschnack.
 
 ![Übersicht](screenshots/uebersicht.png)
@@ -9,10 +9,11 @@ erzeugen und der Steuerberatung die Unterlagen für das Jahr übergeben – ohne
 
 | | |
 |---|---|
-| **Systemvoraussetzung** | Mac mit Apple-Chip, macOS 14 oder neuer |
-| **Daten** | Liegen lokal auf deinem Mac (Ordner wählbar, z. B. in einer Nextcloud). Kein Konto, keine Cloud, keine KI-Dienste |
-| **Installation** | `Belegpult.dmg` laden, öffnen, App nach *Programme* ziehen |
-| **Sicherheit** | Signiert und von Apple notarisiert. Updates sind zusätzlich mit dem Schlüssel des Herausgebers unterschrieben |
+| **Mac** | Apple-Chip, macOS 14 oder neuer |
+| **Windows** | Windows 10 (ab Version 1809) oder Windows 11, 64 Bit (x64 oder ARM64) |
+| **Daten** | Liegen lokal auf deinem Rechner (Ordner wählbar, z. B. in einer Nextcloud). Kein Konto, keine Cloud, keine KI-Dienste |
+| **Installation** | Siehe [Installieren](#installieren-und-aktualisieren) |
+| **Sicherheit** | Mac: signiert und von Apple notarisiert. Windows: ohne Microsoft-Zertifikat, deshalb erscheint beim ersten Start ein Hinweis. Updates sind auf beiden Systemen mit dem Schlüssel des Herausgebers unterschrieben und werden vor der Installation geprüft |
 | **Updates** | Suche höchstens einmal täglich beim Start (abschaltbar), Installation auf Knopfdruck, kein Konto nötig |
 | **Sprache** | Deutsch |
 
@@ -23,7 +24,7 @@ erzeugen und der Steuerberatung die Unterlagen für das Jahr übergeben – ohne
 - Änderungen nur mit Begründung, frühere Fassungen bleiben erhalten
 - Angebote mit einem Klick zur Rechnung, Abschlags- und Schlussrechnungen, Rechnungskorrektur
 - Wiederkehrende Rechnungen (es entstehen nur Entwürfe, verschickt wird nie automatisch)
-- PDF mit Logo und GiroCode, Versand per E-Mail (SMTP oder Mail-App dieses Macs)
+- PDF mit Logo und GiroCode, Versand per E-Mail (SMTP oder installiertes Mail-Programm)
 
 ![Rechnung](screenshots/rechnung.png)
 
@@ -53,14 +54,17 @@ erzeugen und der Steuerberatung die Unterlagen für das Jahr übergeben – ohne
 - Zeiterfassung je Kunde und Excel-Assistent: Tätigkeitsnachweis einfügen, Rechnungsentwurf erzeugen
 - Kunden und Artikel, Textbausteine, Anhänge an Belegen
 - Tägliche automatische Sicherung, Wiederherstellung mit Schutz der bereits ausgestellten Belege
-- Mehrere Macs mit gemeinsamem Datenordner (immer nur an einem Mac arbeiten)
+- Änderungsprotokoll mit Prüfsummen; ausgestellte PDF und XML werden schon beim Abschluss abgelegt
+- Mehrere Rechner mit gemeinsamem Datenordner, auch Mac und Windows gemischt (immer nur an einem Rechner arbeiten)
 
 ## Grenzen
 
 - Keine Buchhaltung und keine Normprüfung der E-Rechnung
+- Keine GoBD-Zertifizierung; Abläufe und Aufbewahrung bitte mit der Steuerberatung abstimmen
 - Nicht abgebildet: nicht steuerbare sonstige Leistungen an Drittländer, Differenzbesteuerung (§ 25a), Durchschnittssätze (§ 24)
 - Die Wahl des richtigen Steuerfalls bleibt eine steuerliche Entscheidung
-- Intel-Macs, iPhone, iPad und Windows werden nicht unterstützt
+- Intel-Macs, iPhone und iPad werden nicht unterstützt
+- Windows: Die Übergabe an Outlook und eM Client ist noch nicht auf vielen Rechnern erprobt; der Versand per SMTP hängt nicht davon ab
 
 ## Update-Suche und Verbindung zu GitHub
 
@@ -71,8 +75,21 @@ Programmpaket herunter; Download und Installation startest du selbst.
 
 ## Installieren und aktualisieren
 
+**Mac**
+
 1. Unter [Releases](../../releases/latest) die Datei `Belegpult.dmg` laden.
 2. Öffnen und **Belegpult** in den Ordner **Programme** ziehen, dann starten.
-3. Später: *Einstellungen → Allgemein → Updates*, oder einfach die Meldung beim Start bestätigen.
+
+**Windows**
+
+1. Unter [Releases](../../releases/latest) die Datei `Belegpult-Setup-x64.exe` laden (für Geräte mit ARM-Prozessor `Belegpult-Setup-arm64.exe`).
+2. Datei starten. Zeigt Windows „Der Computer wurde durch Windows geschützt“, über *Weitere Informationen* → *Trotzdem ausführen*
+   fortfahren. Der Hinweis erscheint, weil das Programm kein Microsoft-Zertifikat trägt.
+3. Installiert wird nur für dein Benutzerkonto, ohne Administratorrechte und ohne weitere Software.
+
+**Vorhandene Daten:** Auf einem weiteren Rechner im Einrichtungsassistenten *Vorhandene Daten verwenden …* wählen und den gemeinsamen
+Datenordner angeben. Vorher auf allen Rechnern dieselbe Version installieren.
+
+**Updates:** *Einstellungen → Allgemein → Updates*, oder einfach die Meldung beim Start bestätigen.
 
 Auf diesem Repository liegen nur die fertigen Programmpakete, kein Quellcode und keine Daten. Die Screenshots zeigen Beispieldaten.
