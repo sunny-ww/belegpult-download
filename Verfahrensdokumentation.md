@@ -19,6 +19,10 @@ empfangene E-Rechnungen abgelegt. Die Buchführung selbst und die Steuererkläru
 - Geräte: [z. B. ein Mac, ein Windows-PC]
 - Zugriff haben: [Personen]. Die Geräte sind durch [Benutzerkonto mit Passwort, Festplattenverschlüsselung] geschützt.
 - Datenordner: [Ort, z. B. Nextcloud-Ordner; wer betreibt den Server?]
+- Die Datendatei selbst ist nicht verschlüsselt; die App-Sperre schützt nur das Programmfenster. Die Festplattenverschlüsselung
+  (FileVault am Mac, BitLocker oder Geräteverschlüsselung unter Windows) ist eingeschaltet auf: [Geräte].
+- Betreibt ein anderer den Server für den Datenordner oder für Sicherungen, verarbeitet er die Kundendaten im Auftrag. Dafür ist ein
+  Auftragsverarbeitungsvertrag nötig (Art. 28 DSGVO): [Anbieter, Vertrag vom … / eigener Server, entfällt].
 
 ## 2. Ablauf bei Ausgangsrechnungen
 
@@ -39,6 +43,10 @@ einen Grund und bewahrt die bisherige Fassung auf. Bezahlte, stornierte und korr
 
 Zahlungseingänge werden [täglich / wöchentlich] anhand [Bankabruf / Kontoauszug-Datei / Kontoauszug] erfasst. Der Bankabruf und eingelesene
 Kontoauszüge machen nur Vorschläge, auch für Abbuchungen zu Eingangsrechnungen; gebucht wird nach Bestätigung. Zurückgenommene Zahlungen stehen mit Betrag und Datum im Änderungsprotokoll.
+
+Geht mehr ein als offen ist (Mahngebühr, Überzahlung), weist [wer?] den Eingang der Rechnung zu und bestätigt die Aufteilung. Die Rechnung
+wird nur bis zum offenen Betrag ausgeglichen; der Mehrbetrag steht ab Version 1.9.3 mit Rechnungsnummer unter *Steuerberater → Sonderposten*
+und in der Rechnungsliste. Eine nach der Rechnung einzeln eingehende Mahngebühr wird ebenso zugewiesen; die bezahlte Rechnung bleibt unverändert. Rückzahlung und steuerliche Behandlung klärt [wer?] mit der Steuerberatung.
 
 ## 4. Eingangsrechnungen
 

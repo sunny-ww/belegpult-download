@@ -8,7 +8,7 @@ Ein einfaches Rechnungsprogramm für Mac und Windows – ohne Abo, ohne Cloud, o
 
 - Rechnungen, Angebote, Abschläge und Korrekturen mit fortlaufender Nummer
 - E-Rechnungen erzeugen (ZUGFeRD, XRechnung) und empfangen
-- Zahlungen, Skonto und Mahnungen; Bankabruf (FinTS, nur lesend) mit Buchungsvorschlägen
+- Zahlungen, Skonto, Überzahlungen und Mahnungen; Bankabruf (FinTS, nur lesend) mit Buchungsvorschlägen
 - Berichte, Umsatzsteuer-Übersicht, DATEV-Export und Jahrespaket für die Steuerberatung
 - Zeiterfassung, wiederkehrende Rechnungen, Versand per E-Mail
 - Tägliche Sicherung; gemeinsamer Datenordner für mehrere Rechner, auch Mac und Windows gemischt
@@ -36,8 +36,8 @@ Updates bietet Belegpult beim Start an.
   gilt für die Dateien dort der Datenschutz dieses Anbieters.
 - Der Herausgeber erhält keine Daten: kein Konto, keine Werbung, keine Nutzungsstatistik, keine Fehlerberichte, keine KI-Dienste.
 - Ins Internet geht Belegpult nur dafür:
-  - **Updates:** höchstens einmal täglich automatisch eine Anfrage an GitHub, das dabei deine IP-Adresse sieht. Abschaltbar
-    unter *Einstellungen → Allgemein → Updates*.
+  - **Updates:** höchstens einmal täglich automatisch eine Anfrage an GitHub, das dabei deine IP-Adresse sieht. Neue
+    Installationen fragen beim ersten Start danach; umschalten unter *Einstellungen → Allgemein → Updates*.
   - **Bankabruf**, wenn du ihn einrichtest: direkt zu deiner Bank.
   - **E-Mail-Versand**, wenn du ihn nutzt: über deinen eigenen Mailserver oder dein Mail-Programm.
 - PIN und Passwörter speichert Belegpult nur auf Wunsch, im Schlüsselbund (Mac) oder in der Anmeldeinformationsverwaltung (Windows).
