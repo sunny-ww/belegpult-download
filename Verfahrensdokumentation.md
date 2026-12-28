@@ -65,13 +65,13 @@ gebucht wird nach Bestätigung. Zurückgenommene Zahlungen stehen mit Betrag und
 
 Protokolliert werden mit Zeitpunkt unter anderem: Abschluss, Entsperren mit Grund, Versand, Zahlungen und ihre Rücknahme,
 Mahnstufen, Änderungen an Kunden, Artikeln und Einstellungen mit altem und neuem Wert, Eingangsrechnungen, Anhänge und
-Wiederherstellungen. Bei jedem Eintrag stehen das Benutzerkonto des Rechners und der Gerätename (erst in Versionen nach 1.8). Arbeiten
+Wiederherstellungen. Bei jedem Eintrag stehen das Benutzerkonto des Rechners und der Gerätename (ab Version 1.9). Arbeiten
 mehrere Personen, meldet sich jede mit ihrem eigenen Benutzerkonto an: [ja / nur eine Person].
 
 Änderungen an Entwürfen werden nicht protokolliert: Ein Entwurf hat keine Nummer, ist nicht gebucht und nicht verschickt. Verbindlich
 wird er erst mit dem Abschluss, und ab dann wird jede Änderung festgehalten.
 
-Jeder neue Eintrag trägt eine Prüfsumme, die auf der vorigen aufbaut. In Versionen nach 1.8 merkt sich jedes Gerät zusätzlich seinen letzten Eintrag; fehlt
+Jeder neue Eintrag trägt eine Prüfsumme, die auf der vorigen aufbaut. Ab Version 1.9 merkt sich jedes Gerät zusätzlich seinen letzten Eintrag; fehlt
 er später, wurde das Protokoll gekürzt, ersetzt oder neu geschrieben. Das **Jahrespaket** prüft Protokoll, abgelegte und
 versendete Dateien sowie Eingangsrechnungen und nennt Abweichungen.
 
