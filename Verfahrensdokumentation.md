@@ -37,13 +37,14 @@ einen Grund und bewahrt die bisherige Fassung auf. Bezahlte, stornierte und korr
 
 ## 3. Zahlungen
 
-Zahlungseingänge werden [täglich / wöchentlich] anhand [Bankabruf / Kontoauszug] erfasst. Der Bankabruf macht nur Vorschläge,
-gebucht wird nach Bestätigung. Zurückgenommene Zahlungen stehen mit Betrag und Datum im Änderungsprotokoll.
+Zahlungseingänge werden [täglich / wöchentlich] anhand [Bankabruf / Kontoauszug-Datei / Kontoauszug] erfasst. Der Bankabruf und eingelesene
+Kontoauszüge machen nur Vorschläge, auch für Abbuchungen zu Eingangsrechnungen; gebucht wird nach Bestätigung. Zurückgenommene Zahlungen stehen mit Betrag und Datum im Änderungsprotokoll.
 
 ## 4. Eingangsrechnungen
 
 - **E-Rechnungen (XRechnung, ZUGFeRD):** Die empfangene Datei wird in Belegpult abgelegt, unverändert und mit Prüfsumme.
 - **Andere Rechnungen (einfaches PDF, Papier):** Belegpult nimmt sie nicht an. Sie werden abgelegt in [Ordner, Programm oder Ablage].
+- Abziehbare Vorsteuer und das Datum, an dem sie zählt, prüft [wer?]; Vorgabe sind Steuer und Datum der Rechnung. Änderungen stehen im Änderungsprotokoll.
 - Geprüft und bezahlt werden sie von [wer, wie?].
 - E-Mails, die über den reinen Versand der Rechnung hinaus Wichtiges enthalten (z. B. Absprachen zum Preis), werden aufbewahrt in
   [Ort].
@@ -68,21 +69,27 @@ Mahnstufen, Änderungen an Kunden, Artikeln und Einstellungen mit altem und neue
 Wiederherstellungen. Bei jedem Eintrag stehen das Benutzerkonto des Rechners und der Gerätename (ab Version 1.9). Arbeiten
 mehrere Personen, meldet sich jede mit ihrem eigenen Benutzerkonto an: [ja / nur eine Person].
 
-Änderungen an Entwürfen werden nicht protokolliert: Ein Entwurf hat keine Nummer, ist nicht gebucht und nicht verschickt. Verbindlich
+Wird ein Entwurf gelöscht, steht das ab Version 1.9.2 mit Empfänger und Betrag im Protokoll. Änderungen an Entwürfen werden nicht protokolliert: Ein Entwurf hat keine Nummer, ist nicht gebucht und nicht verschickt. Verbindlich
 wird er erst mit dem Abschluss, und ab dann wird jede Änderung festgehalten.
 
 Jeder neue Eintrag trägt eine Prüfsumme, die auf der vorigen aufbaut. Ab Version 1.9 merkt sich jedes Gerät zusätzlich seinen letzten Eintrag; fehlt
 er später, wurde das Protokoll gekürzt, ersetzt oder neu geschrieben. Das **Jahrespaket** prüft Protokoll, abgelegte und
 versendete Dateien sowie Eingangsrechnungen und nennt Abweichungen.
 
+Ab Version 1.9.2 lässt sich zusätzlich ein **Protokollschlüssel** einrichten (*Einstellungen → Daten → Änderungsprotokoll*): [ja, seit … / nein].
+Alle Geräte des Datenordners verwenden denselben Schlüssel; er wird auf jedem weiteren Gerät einmal eingegeben und liegt dort im
+Schlüsselspeicher des Betriebssystems, nicht im Datenordner. Ohne ihn lassen sich neue Einträge nicht unbemerkt fälschen. Der
+ausgedruckte Schlüssel liegt [Ort].
+
 **Grenzen:** Die Dateien liegen in einem gewöhnlichen Ordner. Prüfsummen machen Eingriffe sichtbar, verhindern sie aber nicht;
-wer das Verfahren kennt und auch den gemerkten Stand auf den Geräten ändert, kann das umgehen. Deshalb kommt es
+wer das Verfahren kennt, den Protokollschlüssel hat (falls eingerichtet) und auch den gemerkten Stand auf den Geräten ändert, kann das umgehen. Deshalb kommt es
 zusätzlich auf den Zugriffsschutz (Abschnitt 1) und die getrennten Sicherungen (Abschnitt 7) an.
 
 ## 7. Sicherung
 
 - Das Programm sichert die Datendatei an jedem Tag, an dem etwas geändert wird. Aufbewahrt werden 30 Tage und danach je Monat die erste Sicherung.
 - Vollsicherung des ganzen Datenordners (verschlüsselt): [wöchentlich automatisch / von Hand], abgelegt auf [Ort außerhalb des Datenordners].
+- Vollsicherungen ab Version 1.9.2 lassen sich nur mit Version 1.9.2 oder neuer öffnen; ältere Sicherungen bleiben lesbar.
 - Der Wiederherstellungsschlüssel liegt [Ort].
 - Die Wiederherstellung wurde zuletzt geprüft am [Datum].
 
